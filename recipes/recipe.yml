@@ -8,12 +8,12 @@ description: Personal spin of bluefin / bazzite
 # the base image to build on top of (FROM) and the version tag to use
 base-image: ghcr.io/ublue-os/bluefin-dx
 #base-image: ghcr.io/ublue-os/bazzite-dx
-image-version: stable # You can pin to a specific version of Fedora as well
+image-version: stable-daily # You can pin to a specific version of Fedora as well
 
 # build stages, run before the main image; their output is pulled in with the copy module
 stages:
   - name: ghostty
-    from: ghcr.io/ublue-os/bluefin-dx:stable # build against the same libraries as the final image
+    from: ghcr.io/ublue-os/bluefin-dx:stable-daily # build against the same libraries as the final image
     modules:
       - type: script
         scripts:
